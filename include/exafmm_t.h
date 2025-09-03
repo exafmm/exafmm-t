@@ -1,5 +1,6 @@
 #ifndef exafmm_t_h
 #define exafmm_t_h
+#include <cstdint>
 #include <algorithm>
 #include <cassert>
 #include <cmath>
