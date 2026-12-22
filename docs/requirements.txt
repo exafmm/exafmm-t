@@ -1,4 +1,4 @@
-docutils==0.16
+docutils==0.23.1
 sphinx>=2.0
 breathe>=4.13.0
 exhale
